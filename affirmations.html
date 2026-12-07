@@ -140,9 +140,6 @@
     }
 
   </style>
-<!-- Privacy-friendly analytics by Plausible — script itself is only
-     loaded after the visitor accepts cookies (see cookie consent
-     script near the end of <body>). This stub just queues events. -->
 <script>
 
     function toggleMobSub(btn) {
@@ -184,12 +181,12 @@
       if (e.target.closest('#mob-nav a')) setTimeout(closeMobNav, 150);
     });
 
-  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-  plausible.init()
 </script>
 <script src="/cmg-cart.js"></script>
 <!-- CMG-NAV-20260617191856 -->
 <!-- revert-20260617193702 -->
+  <link rel="stylesheet" href="/cmg-analytics.css">
+  <script defer src="/cmg-analytics.js"></script>
 </head>
 <body>
   <script>
@@ -742,47 +739,6 @@
     </div>
   </footer>
 
-  <!-- COOKIE CONSENT BANNER -->
-  <div id="cookie-banner" style="display:none;">
-    <p>We use essential cookies to keep your basket working. We also use <a href="/cookie-policy.html">Plausible Analytics</a> — privacy-friendly, no personal data collected. <a href="/cookie-policy.html">Cookie Policy</a></p>
-    <button class="cookie-btn cookie-btn-accept" onclick="cmgAcceptCookies()">Accept All</button>
-    <button class="cookie-btn cookie-btn-essential" onclick="cmgEssentialOnlyCookies()">Essential Only</button>
-  </div>
-
-  <script>
-    // Cookie consent: "Accept All" loads the Plausible analytics
-    // script; "Essential Only" stores the choice but never loads it.
-    // Both use the shared safe storage wrapper defined at the top
-    // of <body>, so this still works if localStorage is blocked.
-    function cmgLoadAnalytics() {
-      if (document.getElementById('cmg-plausible-script')) return;
-      var s = document.createElement('script');
-      s.id = 'cmg-plausible-script';
-      s.async = true;
-      s.src = 'https://plausible.io/js/pa-Cxk8PXNpeptW3BnTK8Zyt.js';
-      document.head.appendChild(s);
-    }
-
-    (function() {
-      var consent = cmgSafeStorage.getItem('cmg_cookie_consent');
-      if (!consent) {
-        document.getElementById('cookie-banner').style.display = 'flex';
-      } else if (consent === 'accepted') {
-        cmgLoadAnalytics();
-      }
-    })();
-
-    function cmgAcceptCookies() {
-      cmgSafeStorage.setItem('cmg_cookie_consent', 'accepted');
-      cmgLoadAnalytics();
-      document.getElementById('cookie-banner').style.display = 'none';
-    }
-
-    function cmgEssentialOnlyCookies() {
-      cmgSafeStorage.setItem('cmg_cookie_consent', 'essential');
-      document.getElementById('cookie-banner').style.display = 'none';
-    }
-  </script>
   <button type="button" class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">&#8593;</button>
   <style>
     .back-to-top{position:fixed;bottom:20px;right:20px;width:48px;height:48px;border-radius:50%;background:var(--rose);color:#fff;border:none;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,visibility .25s,transform .25s;z-index:90;display:flex;align-items:center;justify-content:center;}

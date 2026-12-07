@@ -255,8 +255,6 @@
     .cmg-sale-price del, .cmg-sale-price del .price { color: #695b57; font-size: 0.9em; }
     .cmg-sale-price strong { color: #8a383c; white-space: nowrap; }
   </style>
-<!-- Privacy-friendly analytics by Plausible -->
-<script async src="https://plausible.io/js/pa-Cxk8PXNpeptW3BnTK8Zyt.js"></script>
 <script>
 
     function toggleMobSub(btn) {
@@ -298,8 +296,6 @@
       if (e.target.closest('#mob-nav a')) setTimeout(closeMobNav, 150);
     });
 
-  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-  plausible.init()
 </script>
   <script src="/cmg-cart.js?v=11"></script>
   
@@ -311,6 +307,8 @@
   window.cmgPackageData = {"candle-lovers": {"title": "The Candle Lover's Collection", "price": "£36.99", "priceId": "price_1TizjTQpAVWZATGh4CmdKhgQ", "description": "A beautifully curated collection of three handcrafted soy wax candles.\n\nPresented with love: shredded tissue, luxury gift box and branded ribbon.", "contents": ["Amethyst - Candle", "Me Time - Candle", "Meditation - Candle"]}, "dads-treat": {"title": "The Dad's Treat Box", "price": "£18.99", "priceId": "price_1TizjTQpAVWZATGhWVSs7WsZ", "description": "A thoughtfully curated gift for the man who deserves something special.\n\nPresented with love: shredded tissue, luxury gift box and branded ribbon.", "contents": ["Recharge Black Pepper - Candle", "Intergalactic - Candle"]}, "eco-gifting": {"title": "The Handmade Gift Set", "price": "£41.99", "priceId": "price_1TizjSQpAVWZATGhWPcBdmMJ", "description": "A selection of handmade gifts, presented in a gift box.\n\nPresented with love: shredded tissue, luxury gift box and branded ribbon.", "contents": ["Hand-Cast Jesmonite Candle", "Resin Hamsa Tealight Holder", "OceanKind Scottish & Northumberland Coast Keyring"], "tagline": "A selection of handmade gifts from the Scottish Borders."}, "grand-occasion": {"title": "The Grand Occasion Gift Box", "price": "£59.99", "priceId": "price_1TizjSQpAVWZATGhQ0rPeVKJ", "description": "When only the very best will do. A show-stopping luxury hamper.\n\nPresented with love: shredded tissue, luxury gift box and branded ribbon.", "contents": ["Amethyst - Candle", "Rose Floral Bouquet - Scented Wax Melt Bouquet Elements", "Cylinder Style Wax Melt Warmer", "Champagne Toast - 6 Cell Wax Melt Clamshell", "Champagne Grapes & Roses - 6 Cell Wax Melt Clamshell", "Moon Face Fridge Magnets"]}, "luxury-spa": {"title": "The Luxury Home Spa", "price": "£59.99", "priceId": "price_1TizjRQpAVWZATGhirHKlaaU", "description": "Transform your home into a sanctuary with our most relaxing products.\n\nPresented with love: shredded tissue, luxury gift box and branded ribbon.", "contents": ["Heart Chakra - Candle", "Rose Floral Bouquet - Scented Wax Melt Bouquet Elements", "Handmade Arch Jesmonite Wax Melt Warmer", "Passionfruit Martini - 6 Cell Wax Melt Clamshell"]}, "relaxation-box": {"title": "The Relaxation Box", "price": "£46.99", "priceId": "price_1TizjRQpAVWZATGh9vXf9b9G", "description": "The perfect gift for someone who needs to unwind.\n\nPresented with love: shredded tissue, luxury gift box and branded ribbon.", "contents": ["Meditation - Candle", "Me Time - Candle", "Nordic Style Wax Melt Warmer", "Passionfruit Martini & Coconut - 6 Cell Wax Melt Clamshell"]}, "wax-melt-treat": {"title": "The Wax Melt Treat", "price": "£18.99", "priceId": "price_1TizjQQpAVWZATGhMEjUk5h3", "description": "Three beautifully scented wax melt clamshells in a luxury gift box.\n\nPresented with love: shredded tissue, luxury gift box and branded ribbon.", "contents": ["Champagne Toast - 6 Cell Wax Melt Clamshell", "Champagne Grapes & Roses - 6 Cell Wax Melt Clamshell", "Passionfruit Martini - 6 Cell Wax Melt Clamshell"]}};
   </script>
 <!-- CMG v2.1 -->
+  <link rel="stylesheet" href="/cmg-analytics.css">
+  <script defer src="/cmg-analytics.js"></script>
 </head>
 <body>
 
@@ -1409,25 +1407,6 @@ function cmgSwapImage(select) {
 </script>
 
 
-  <!-- COOKIE CONSENT BANNER -->
-  <div id="cookie-banner" style="display:none;">
-    <p>We use essential cookies to keep your basket working. We also use <a href="/cookie-policy.html">Plausible Analytics</a> — privacy-friendly, no personal data collected. <a href="/cookie-policy.html">Cookie Policy</a></p>
-    <button class="cookie-btn cookie-btn-accept" onclick="cmgAcceptCookies()">Accept All</button>
-    <button class="cookie-btn cookie-btn-essential" onclick="cmgAcceptCookies()">Essential Only</button>
-  </div>
-
-  <script>
-    // Cookie consent
-    (function() {
-      if (!localStorage.getItem('cmg_cookie_consent')) {
-        document.getElementById('cookie-banner').style.display = 'flex';
-      }
-    })();
-    function cmgAcceptCookies() {
-      localStorage.setItem('cmg_cookie_consent', 'true');
-      document.getElementById('cookie-banner').style.display = 'none';
-    }
-  </script>
 
 
 <script>

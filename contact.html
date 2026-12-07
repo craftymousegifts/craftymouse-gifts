@@ -183,8 +183,6 @@
       main, .shop-layout, section { padding-top: 8px; }
     }
   </style>
-<!-- Privacy-friendly analytics by Plausible -->
-<script async src="https://plausible.io/js/pa-Cxk8PXNpeptW3BnTK8Zyt.js"></script>
 <script>
 
     function toggleMobSub(btn) {
@@ -226,12 +224,12 @@
       if (e.target.closest('#mob-nav a')) setTimeout(closeMobNav, 150);
     });
 
-  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-  plausible.init()
 </script>
 <script src="/cmg-cart.js"></script>
 <!-- CMG-NAV-20260617191856 -->
 <!-- revert-20260617193702 -->
+  <link rel="stylesheet" href="/cmg-analytics.css">
+  <script defer src="/cmg-analytics.js"></script>
 </head>
 <body>
   <div class="promo">10% off your first order – use code <strong>WELCOME10</strong> &nbsp;•&nbsp; Free UK delivery on orders of £30 or more</div>
@@ -433,24 +431,6 @@
           window.location.href = 'mailto:contact@craftymousegifts.com?subject=Contact%20Form%20Enquiry';
         });
     });
-  </script>
-  <!-- COOKIE CONSENT BANNER -->
-  <div id="cookie-banner" style="display:none;">
-    <p>We use essential cookies to keep your basket working. We also use <a href="/cookie-policy.html">Plausible Analytics</a> — privacy-friendly, no personal data collected. <a href="/cookie-policy.html">Cookie Policy</a></p>
-    <button class="cookie-btn cookie-btn-accept" onclick="cmgAcceptCookies()">Accept All</button>
-    <button class="cookie-btn cookie-btn-essential" onclick="cmgAcceptCookies()">Essential Only</button>
-  </div>
-  <script>
-    // Cookie consent
-    (function() {
-      if (!localStorage.getItem('cmg_cookie_consent')) {
-        document.getElementById('cookie-banner').style.display = 'flex';
-      }
-    })();
-    function cmgAcceptCookies() {
-      localStorage.setItem('cmg_cookie_consent', 'true');
-      document.getElementById('cookie-banner').style.display = 'none';
-    }
   </script>
   <button type="button" class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">&#8593;</button>
   <style>

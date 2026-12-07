@@ -101,8 +101,6 @@
       .header-actions{gap:12px;}
     }
   </style>
-<!-- Privacy-friendly analytics by Plausible -->
-<script async src="https://plausible.io/js/pa-Cxk8PXNpeptW3BnTK8Zyt.js"></script>
 <script>
     function closeMobNav() {
       const menu = document.getElementById('mob-nav');
@@ -137,12 +135,12 @@
       if (e.target.closest('#mob-nav a')) setTimeout(closeMobNav, 150);
     });
 
-  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i|{}};
-  plausible.init()
 </script>
 <script src="/cmg-cart.js"></script>
 <!-- CMG-NAV-20260617191856 -->
 <!-- revert-20260617193702 -->
+  <link rel="stylesheet" href="/cmg-analytics.css">
+  <script defer src="/cmg-analytics.js"></script>
 </head>
 <body>
   <div class="promo">10% off your first order – use code <strong>WELCOME10</strong> &nbsp;•&nbsp; Free UK delivery on orders of £30 or more</div>
@@ -183,7 +181,7 @@
   <div class="breadcrumb"><a href="/index.html">Home</a> › Cookie Policy</div>
   <div class="policy-body">
     <h1>Cookie Policy</h1>
-    <p class="updated">Last updated: 16 June 2026</p>
+    <p class="updated">Last updated: 7 December 2026</p>
 
     <p>This policy explains what cookies are, which ones we use on craftymousegifts.com, and how you can control them.</p>
 
@@ -195,24 +193,27 @@
     <table>
       <tr><th>Cookie / Storage</th><th>Purpose</th><th>Type</th><th>Duration</th></tr>
       <tr><td>cmg_cart</td><td>Stores your shopping basket so items are remembered as you browse</td><td>Essential</td><td>Until cleared</td></tr>
-      <tr><td>cmg_cookie_consent</td><td>Remembers your cookie consent choice</td><td>Essential</td><td>1 year</td></tr>
-      <tr><td>Plausible Analytics</td><td>Privacy-friendly website analytics — counts page visits and traffic sources. No personal data is collected and no cookies are set by Plausible.</td><td>Analytics (cookie-free)</td><td>N/A</td></tr>
+      <tr><td>cmg_analytics_consent</td><td>Remembers your cookie preference in browser storage</td><td>Essential</td><td>Until cleared</td></tr>
+      <tr><td>_ga, _ga_*</td><td>Google Analytics uses these cookies to distinguish visits and retain session information.</td><td>Optional analytics</td><td>Up to 2 years</td></tr>
+      <tr><td>Plausible Analytics</td><td>Counts page visits and traffic sources without setting cookies.</td><td>Optional analytics</td><td>N/A</td></tr>
     </table>
     </div>
 
     <h2>What We Don't Use</h2>
     <ul>
-      <li>Advertising or tracking cookies</li>
+      <li>Advertising cookies</li>
       <li>Third-party social media cookies</li>
       <li>Profiling or behavioural targeting cookies</li>
-      <li>Google Analytics or Facebook Pixel</li>
+      <li>Facebook Pixel</li>
     </ul>
 
     <h2>Essential Cookies</h2>
     <p>Essential cookies (like your shopping basket) are necessary for the website to function. They cannot be switched off as the site would not work without them. They do not store any personally identifiable information.</p>
 
     <h2>Analytics</h2>
-    <p>We use <a href="https://plausible.io" target="_blank" rel="noopener">Plausible Analytics</a>, a privacy-first analytics tool that does not use cookies and does not collect any personal data. It simply counts visits and page views to help us improve our website. No consent is required for Plausible.</p>
+    <p>If you allow analytics, we use Google Analytics and Plausible to measure page visits, traffic sources and clicks to Gift Builder. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and <a href="https://plausible.io/privacy">Plausible’s Privacy Policy</a>.</p>
+    <p>You can withdraw your choice using the button below and selecting Essential only.</p>
+    <p><button type="button" data-cmg-cookie-settings>Change cookie preferences</button></p>
 
     <h2>Managing Cookies</h2>
     <p>You can control and delete cookies through your browser settings. Note that disabling essential cookies (like the cart cookie) may affect how the site works for you. For guidance on managing cookies in your browser:</p>
@@ -265,30 +266,6 @@
       <p>© 2026 Crafty Mouse Gifts · Registered address: 66 Paul Street, London, EC2A 4NA · <a href="mailto:contact@craftymousegifts.com" style="color:rgba(255,255,255,.5);">contact@craftymousegifts.com</a></p>
     </div>
   </footer>
-  <!-- Cookie Consent Banner -->
-  <div id="cmg-cookie-banner">
-    <div>🍪 We use essential cookies to make our site work and analytics cookies (Plausible — privacy-friendly, no personal data) to understand how visitors use it. <a href="/cookie-policy.html">Cookie Policy</a> · <a href="/privacy.html">Privacy Policy</a></div>
-    <div class="cookie-btns">
-      <button class="cookie-btn-accept" onclick="cmgAcceptCookies()">Accept all</button>
-      <button class="cookie-btn-decline" onclick="cmgDeclineCookies()">Essential only</button>
-    </div>
-  </div>
-  <script>
-    function cmgShowCookieBanner() {
-      if (!localStorage.getItem('cmg_cookie_consent')) {
-        setTimeout(() => document.getElementById('cmg-cookie-banner').classList.add('show'), 800);
-      }
-    }
-    function cmgAcceptCookies() {
-      localStorage.setItem('cmg_cookie_consent', 'accepted');
-      document.getElementById('cmg-cookie-banner').classList.remove('show');
-    }
-    function cmgDeclineCookies() {
-      localStorage.setItem('cmg_cookie_consent', 'essential');
-      document.getElementById('cmg-cookie-banner').classList.remove('show');
-    }
-    cmgShowCookieBanner();
-  </script>
   <button type="button" class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">&#8593;</button>
   <style>
     .back-to-top{position:fixed;bottom:20px;right:20px;width:48px;height:48px;border-radius:50%;background:var(--rose);color:#fff;border:none;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,visibility .25s,transform .25s;z-index:90;display:flex;align-items:center;justify-content:center;}

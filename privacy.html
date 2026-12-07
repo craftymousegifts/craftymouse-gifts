@@ -99,8 +99,6 @@
       .header-actions{gap:12px;}
     }
   </style>
-<!-- Privacy-friendly analytics by Plausible -->
-<script async src="https://plausible.io/js/pa-Cxk8PXNpeptW3BnTK8Zyt.js"></script>
 <script>
     function closeMobNav() {
       const menu = document.getElementById('mob-nav');
@@ -135,12 +133,12 @@
       if (e.target.closest('#mob-nav a')) setTimeout(closeMobNav, 150);
     });
 
-  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i|{}};
-  plausible.init()
 </script>
 <script src="/cmg-cart.js"></script>
 <!-- CMG-NAV-20260617191856 -->
 <!-- revert-20260617193702 -->
+  <link rel="stylesheet" href="/cmg-analytics.css">
+  <script defer src="/cmg-analytics.js"></script>
 </head>
 <body>
   <div class="promo">10% off your first order – use code <strong>WELCOME10</strong> &nbsp;•&nbsp; Free UK delivery on orders of £30 or more</div>
@@ -181,7 +179,7 @@
   <div class="breadcrumb"><a href="/index.html">Home</a> › Privacy Policy</div>
   <div class="policy-body">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 16 June 2026 &nbsp;·&nbsp; Effective: 16 June 2026</p>
+    <p class="updated">Last updated: 7 December 2026 &nbsp;·&nbsp; Effective: 16 June 2026</p>
 
     <div class="highlight-box">Crafty Mouse Gifts is committed to protecting your privacy. This policy explains what data we collect, why, and how we use it. We comply with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.</div>
 
@@ -198,7 +196,7 @@
       <tr><td>Payment data</td><td>Processing payments (handled securely by Stripe — we never store card details)</td><td>Contract performance</td></tr>
       <tr><td>Order history</td><td>Managing your orders and handling returns</td><td>Contract performance / Legal obligation</td></tr>
       <tr><td>Messages and enquiries</td><td>Responding to your questions and requests</td><td>Legitimate interests</td></tr>
-      <tr><td>Analytics data (anonymised)</td><td>Understanding how visitors use our site (via Plausible — no personal data collected)</td><td>Legitimate interests</td></tr>
+      <tr><td>Website analytics data</td><td>Measuring how people find the site and use the shop and Gift Builder</td><td>Consent</td></tr>
       <tr><td>Marketing preferences</td><td>Sending you news and offers (only with your consent)</td><td>Consent</td></tr>
     </table>
 
@@ -218,7 +216,7 @@
       <li><strong>Stripe</strong> — payment processing (PCI DSS compliant; we never see or store your card details)</li>
       <li><strong>Royal Mail / courier services</strong> — delivery of your order</li>
       <li><strong>Netlify</strong> — website hosting</li>
-      <li><strong>Plausible Analytics</strong> — privacy-friendly website analytics (no personal data, no cookies required)</li>
+      <li><strong>Google Analytics and Plausible Analytics</strong> — measuring how the website is used, if you allow analytics. See our <a href="/cookie-policy.html">Cookie Policy</a> to change your preference.</li>
       <li><strong>Google (Gmail)</strong> — customer communication via contact@craftymousegifts.com</li>
     </ul>
     <p>All third parties are required to handle your data in accordance with applicable data protection law.</p>
@@ -232,7 +230,7 @@
     </ul>
 
     <h2>6. Cookies</h2>
-    <p>We use essential cookies only (for cart functionality and user preferences). We also use Plausible Analytics, which is cookie-free and collects no personal data. Please see our <a href="/cookie-policy.html">Cookie Policy</a> for full details.</p>
+    <p>We use essential browser storage for the basket and your preferences. Google Analytics and Plausible run when you allow analytics. See our <a href="/cookie-policy.html">Cookie Policy</a> for details and to change your choice.</p>
 
     <h2>7. Your Rights Under UK GDPR</h2>
     <ul>
@@ -293,30 +291,6 @@
       <p>© 2026 Crafty Mouse Gifts · Registered address: 66 Paul Street, London, EC2A 4NA · <a href="mailto:contact@craftymousegifts.com" style="color:rgba(255,255,255,.5);">contact@craftymousegifts.com</a></p>
     </div>
   </footer>
-  <!-- Cookie Consent Banner -->
-  <div id="cmg-cookie-banner">
-    <div>🍪 We use essential cookies to make our site work and analytics cookies (Plausible — privacy-friendly, no personal data) to understand how visitors use it. <a href="/cookie-policy.html">Cookie Policy</a> · <a href="/privacy.html">Privacy Policy</a></div>
-    <div class="cookie-btns">
-      <button class="cookie-btn-accept" onclick="cmgAcceptCookies()">Accept all</button>
-      <button class="cookie-btn-decline" onclick="cmgDeclineCookies()">Essential only</button>
-    </div>
-  </div>
-  <script>
-    function cmgShowCookieBanner() {
-      if (!localStorage.getItem('cmg_cookie_consent')) {
-        setTimeout(() => document.getElementById('cmg-cookie-banner').classList.add('show'), 800);
-      }
-    }
-    function cmgAcceptCookies() {
-      localStorage.setItem('cmg_cookie_consent', 'accepted');
-      document.getElementById('cmg-cookie-banner').classList.remove('show');
-    }
-    function cmgDeclineCookies() {
-      localStorage.setItem('cmg_cookie_consent', 'essential');
-      document.getElementById('cmg-cookie-banner').classList.remove('show');
-    }
-    cmgShowCookieBanner();
-  </script>
   <button type="button" class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">&#8593;</button>
   <style>
     .back-to-top{position:fixed;bottom:20px;right:20px;width:48px;height:48px;border-radius:50%;background:var(--rose);color:#fff;border:none;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,visibility .25s,transform .25s;z-index:90;display:flex;align-items:center;justify-content:center;}
