@@ -8,7 +8,7 @@ description: >-
   that celebrates true artisan craftsmanship.
 
 
-  Made from eco‑friendly Jesmonite, this warmer offers a modern, minimalist aesthetic that blends effortlessly with any décor style. The open‑front design allows for easy access to your tealight, while the recessed dish gently warms your favourite wax melts, releasing a clean and consistent fragrance throughout your space.
+  Made from Jesmonite, this warmer offers a modern, minimalist aesthetic that blends effortlessly with any décor style. The open‑front design allows for easy access to your tealight, while the recessed dish gently warms your favourite wax melts, releasing a clean and consistent fragrance throughout your space.
 
 
   Available in a variety of colours and finishes, every warmer features subtle natural variations that make it one‑of‑a‑kind. Stylish, functional, and planet‑conscious, it’s the perfect addition to your home or a thoughtful gift for someone who appreciates handmade décor.

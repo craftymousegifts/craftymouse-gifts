@@ -3,13 +3,13 @@ title: Shimmering Star - Candle
 price: 16
 description: >-
   Shimmering Star features a comforting, warm and sweet scent with a soft floral
-  heart. 
+  heart.
 
 
-  Prepare yourself to relax and unwind by lighting CMG's fragrance oil candle.
 
 
-  The Shimmering Star Candle is relaxation in a glass. Poured into a heatproof tin, this candle features a deep lilac colour in creamy soy wax, topped with crystals, biodegradable glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
+
+  The Shimmering Star Candle is hand-poured. Poured into a heatproof tin, this candle features a deep lilac colour in creamy soy wax, topped with crystals, glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
 
 
   The scent? It blends green leaf top notes with a floral heart of jasmine and violet, resting on a base of musks, vanilla and woods.

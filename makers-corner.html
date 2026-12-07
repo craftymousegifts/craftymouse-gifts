@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maker’s Corner | Crafty Mouse Gifts</title>
+  <meta name="description" content="A collection of supplier guides for making candles, wax melts, reed diffusers and room sprays.">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blush:       #f3e8e6;
+      --blush-mid:   #edddd9;
+      --blush-dark:  #d9c9c5;
+      --rose:        #e46d69;
+      --rose-dark:   #c4524e;
+      --charcoal:    #1e1e1e;
+      --mid:         #555555;
+      --light:       #faf5f3;
+      --white:       #ffffff;
+      --serif:       'Cormorant Garamond', Georgia, serif;
+      --sans:        'Lato', Arial, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      color: var(--charcoal);
+      background: var(--white);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    /* ── PROMO BAR ── */
+    .promo-bar {
+      background: var(--charcoal);
+      color: var(--white);
+      text-align: center;
+      font-family: var(--sans);
+      font-size: 14px;
+      letter-spacing: 0.06em;
+      padding: 11px 16px;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--blush);
+      border-bottom: 1px solid var(--blush-dark);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-top { display: flex; align-items: center; justify-content: space-between; padding: 12px 32px; }
+
+    .social-links {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .social-links a {
+      color: var(--mid);
+      font-size: 18px;
+      transition: color 0.2s;
+    }
+    .social-links a:hover { color: var(--rose); }
+
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-link img, .header-logo img { display: block; width: 120px; height: auto; object-fit: contain; image-rendering: auto; }
+
+    .header-actions {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .header-actions a {
+      color: var(--mid);
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      transition: color 0.2s;
+    }
+    .header-actions a:hover { color: var(--rose); }
+
+    .cart-icon {
+      position: relative;
+      cursor: pointer;
+      color: var(--mid);
+      transition: color 0.2s;
+    }
+    .cart-icon:hover { color: var(--rose); }
+
+    .cart-count {
+      position: absolute;
+      top: -6px;
+      right: -8px;
+      background: var(--rose);
+      color: var(--white);
+      font-size: 10px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: var(--white);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      padding: 0 32px;
+      flex-wrap: wrap;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-item > a {
+      display: block;
+      padding: 14px 16px;
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+    .nav-item > a:hover,
+    .nav-item:hover > a { color: var(--rose); }
+
+    .dropdown {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: var(--white);
+      border: 1px solid var(--blush-dark);
+      border-top: 2px solid var(--rose);
+      min-width: 220px;
+      z-index: 200;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+
+    .nav-item:hover .dropdown { display: block; }
+    /* Bridge gap between nav item and dropdown so mouse can travel to it */
+    .nav-item { padding-bottom: 6px; margin-bottom: -6px; }
+    .dropdown { margin-top: 0; }
+
+    .dropdown a {
+      display: block;
+      padding: 10px 18px;
+      font-size: 13px;
+      color: var(--mid);
+      border-bottom: 1px solid var(--blush);
+      transition: background 0.15s, color 0.15s;
+    }
+    .dropdown a:last-child { border-bottom: none; }
+    .dropdown a:hover { background: var(--light); color: var(--rose); }
+
+    .sub-dropdown {
+      display: none;
+      position: absolute;
+      top: 0;
+      left: 100%;
+      background: var(--white);
+      border: 1px solid var(--blush-dark);
+      border-top: 2px solid var(--rose);
+      min-width: 200px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+    .dropdown .has-sub:hover .sub-dropdown { display: block; }
+    .has-sub { position: relative; }
+    .has-sub > a::after { content: ' ›'; }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 10px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--charcoal);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* ── HERO ── */
+    .cmg-home-sale {
+      padding: clamp(7px, .75vw, 13px);
+      --cmg-tartan-sett: transparent 0 7px, #fae3dfbb 7px 9px, transparent 9px 15px,
+        #582f4a99 15px 21px, transparent 21px 24px, #f8e4d5cc 24px 25px,
+        transparent 25px 30px, #9d485e88 30px 42px, #62395199 42px 44px,
+        transparent 44px 50px, #f9e5dfb5 50px 52px, transparent 52px 64px;
+      background-color: #dc9eaa;
+      background-image:
+        repeating-linear-gradient(135deg, #fff2e828 0 1px, #49213922 1px 2px, transparent 2px 4px),
+        linear-gradient(90deg, var(--cmg-tartan-sett)),
+        linear-gradient(0deg, var(--cmg-tartan-sett));
+      background-size: auto, 64px 64px, 64px 64px;
+      background-repeat: no-repeat, round, round;
+    }
+    .cmg-home-sale-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(320px, 1.25fr) minmax(0, 1fr);
+      background: #fbf4eb;
+      color: #4b2b31;
+    }
+    .cmg-sale-photo { position: relative; min-height: 100%; overflow: hidden; background: #d6ad9f; }
+    .cmg-sale-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .cmg-sale-photo:first-child img { object-position: 50% 58%; }
+    .cmg-home-sale-copy { padding: clamp(16px, 1.5vw, 26px) clamp(12px, 2vw, 28px); text-align: center; }
+    .cmg-home-sale-kicker { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+    .cmg-home-sale h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.85rem, 2.8vw, 3.3rem);
+      font-weight: 600;
+      line-height: 1;
+      margin: 8px 0;
+    }
+    .cmg-home-sale h2 span { display: block; }
+    .cmg-home-sale-offer { font-size: clamp(1.05rem, 1.5vw, 1.45rem); font-weight: 700; }
+    .cmg-home-sale-end { margin: 7px 0 10px; font-size: 0.9rem; line-height: 1.45; }
+    .cmg-home-sale a {
+      display: inline-block;
+      border: 1px solid #542f37;
+      padding: 8px 20px;
+      background: #542f37;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .cmg-home-sale a:hover, .cmg-home-sale a:focus-visible { background: #fbf4eb; color: #542f37; }
+    .cmg-home-sale a.cmg-home-sale-inline {
+      display: inline;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #542f37;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    @media (max-width: 700px) {
+      .cmg-home-sale-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cmg-home-sale-copy { grid-row: 1; grid-column: 1 / -1; }
+      .cmg-sale-photo { aspect-ratio: 2; min-height: 0; }
+    }
+
+    .hero {
+      background: var(--blush);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 420px;
+      align-items: center;
+    }
+
+    .hero-text {
+      padding: 60px 48px 60px 64px;
+    }
+
+    .hero-text h1 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--charcoal);
+      margin-bottom: 20px;
+    }
+
+    .hero-text h1 em {
+      font-style: italic;
+      color: var(--rose-dark);
+    }
+
+    .hero-bullets {
+      list-style: none;
+      margin-bottom: 28px;
+    }
+
+    .hero-bullets li {
+      padding: 5px 0;
+      font-size: 14px;
+      color: var(--mid);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-bullets li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--rose);
+      flex-shrink: 0;
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: var(--mid);
+      margin: 12px 0 24px;
+      line-height: 1.7;
+      max-width: 520px;
+    }
+    .hero-badge {
+      font-family: var(--serif);
+      font-size: 13px;
+      font-style: italic;
+      color: var(--mid);
+      margin-bottom: 28px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--charcoal);
+      color: var(--white);
+      padding: 13px 32px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 2px solid var(--charcoal);
+      transition: background 0.2s, color 0.2s;
+      cursor: pointer;
+    }
+    .btn-primary:hover {
+      background: var(--white);
+      color: var(--charcoal);
+    }
+
+    .btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: var(--charcoal);
+      padding: 13px 32px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 2px solid var(--charcoal);
+      transition: background 0.2s, color 0.2s;
+      cursor: pointer;
+    }
+    .btn-outline:hover {
+      background: var(--charcoal);
+      color: var(--white);
+    }
+
+    .hero-image {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .hero-image img {
+      width: 340px;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    }
+
+    /* ── REVIEWS STRIP ── */
+    .reviews-strip {
+      background: var(--charcoal);
+      color: var(--white);
+      text-align: center;
+      padding: 20px 32px;
+    }
+
+    .reviews-strip .stars {
+      font-size: 16px;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+      color: #f5c842;
+    }
+
+    .reviews-strip p {
+      font-size: 13px;
+      font-style: italic;
+      opacity: 0.85;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* ── CATEGORY GRID ── */
+    .section {
+      padding: 64px 32px;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 400;
+      text-align: center;
+      margin-bottom: 40px;
+      color: var(--charcoal);
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 48px;
+      height: 2px;
+      background: var(--rose);
+      margin: 12px auto 0;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .category-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 2px;
+      aspect-ratio: 4/5;
+      background: var(--blush);
+    }
+
+    .category-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .category-card:hover img { transform: scale(1.04); }
+
+    .category-card .card-label {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(44,44,44,0.75) 0%, transparent 100%);
+      padding: 32px 20px 20px;
+      color: var(--white);
+    }
+
+    .card-label h3 {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 400;
+      margin-bottom: 4px;
+    }
+
+    .card-label span {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.8;
+    }
+
+    /* 5-card bottom row */
+    .category-grid-wide {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .category-card-sm {
+      position: relative;
+      overflow: hidden;
+      border-radius: 2px;
+      aspect-ratio: 3/4;
+      background: var(--blush);
+    }
+
+    .category-card-sm img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .category-card-sm:hover img { transform: scale(1.04); }
+
+    .category-card-sm .card-label {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(44,44,44,0.7) 0%, transparent 100%);
+      padding: 24px 12px 12px;
+      color: var(--white);
+    }
+
+    .category-card-sm .card-label h3 {
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-weight: 400;
+    }
+
+    /* ── GIFT BUILDER BANNER ── */
+    .gift-builder-banner {
+      background: var(--blush-mid);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto 64px;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .gift-builder-banner img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .gift-builder-text {
+      padding: 48px 40px;
+    }
+
+    .gift-builder-text h2 {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 400;
+      margin-bottom: 14px;
+    }
+
+    .gift-builder-text p {
+      font-size: 14px;
+      color: var(--mid);
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    /* ── ABOUT / FOUNDER ── */
+    .about-section {
+      background: var(--light);
+      padding: 72px 32px;
+    }
+
+    .about-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .about-logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .about-logo img {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+
+    .about-badge {
+      font-family: var(--serif);
+      font-size: 13px;
+      font-style: italic;
+      color: var(--mid);
+      text-align: center;
+    }
+
+    .about-text h2 {
+      font-family: var(--serif);
+      font-size: 1.9rem;
+      font-weight: 400;
+      margin-bottom: 6px;
+    }
+
+    .about-text .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 16px;
+    }
+
+    .about-text p {
+      font-size: 14px;
+      color: var(--mid);
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+
+    /* ── USP ROW ── */
+    .usp-row {
+      background: var(--white);
+      padding: 48px 32px;
+      border-top: 1px solid var(--blush);
+      border-bottom: 1px solid var(--blush);
+    }
+
+    .usp-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      text-align: center;
+    }
+
+    .usp-item h4 {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .usp-item p {
+      font-size: 13px;
+      color: var(--mid);
+      line-height: 1.6;
+    }
+
+    .usp-icon {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    /* ── GALLERY ── */
+    .gallery-section {
+      padding: 64px 32px;
+      background: var(--white);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      transition: opacity 0.2s;
+    }
+    .gallery-grid img:hover { opacity: 0.88; }
+
+    /* ── REVIEWS SECTION ── */
+    .reviews-section {
+      background: var(--blush);
+      padding: 64px 32px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .review-card {
+      background: var(--white);
+      padding: 28px 24px;
+      border-radius: 2px;
+    }
+
+    .review-stars {
+      color: #f5c842;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .review-text {
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--charcoal);
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+
+    .review-author {
+      font-size: 12px;
+      color: var(--mid);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* ── FOOTER ── */
+
+    /* ── MOBILE NAV ── */
+    .mobile-menu {
+      display: none;
+      background: var(--white);
+      border-top: 1px solid var(--blush);
+      padding: 16px 0;
+    }
+
+    @media(max-width:900px){
+      .mobile-menu.open{
+        display:block;
+        position: fixed;
+        left: 0;
+        right: 0;
+        max-height: calc(100vh - var(--mm-top, 96px));
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        z-index: 99;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      }
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 11px 28px;
+      font-size: 14px;
+      color: var(--charcoal);
+      border-bottom: 1px solid var(--blush);
+    }
+    .mobile-menu a:hover { color: var(--rose); }
+
+    .mobile-menu .mobile-sub a {
+      padding-left: 44px;
+      font-size: 13px;
+      color: var(--mid);
+    }
+
+    .mobile-sub { display: none; }
+    .mobile-sub.open { display: block; }
+    .mobile-nav-row { display: flex; align-items: stretch; border-bottom: 1px solid var(--blush); }
+    .mobile-nav-row a { flex: 1; border-bottom: none; }
+    .mobile-sub-toggle {
+      background: none; border: none; padding: 0 24px;
+      font-size: 12px; color: var(--charcoal); cursor: pointer;
+      transition: transform .2s; display: flex; align-items: center;
+    }
+    .mobile-sub-toggle.open { transform: rotate(180deg); }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      position: relative;
+      background: linear-gradient(135deg, #e8d5d0 0%, #f3e8e6 40%, #edddd9 70%, #dfc8c2 100%);
+      padding: 22px 0;
+      overflow: hidden;
+    }
+    .trust-bar::before,
+    .trust-bar::after {
+      content: '';
+      position: absolute;
+      top: 0; bottom: 0;
+      width: 80px;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .trust-bar::before {
+      left: 0;
+      background: linear-gradient(to right, #e2cdc8, transparent);
+    }
+    .trust-bar::after {
+      right: 0;
+      background: linear-gradient(to left, #dfc8c2, transparent);
+    }
+    .trust-bar-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-weight: 500;
+      color: #3a2a28;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+    .trust-icon {
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    @media (max-width: 700px) {
+      .trust-bar-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px 20px;
+        padding: 0 20px;
+      }
+      .trust-item { font-size: 0.9rem; }
+    }
+
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .nav-inner { display: none; }
+      .hamburger { display: flex; }
+
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .hero-image { display: none; }
+      .hero-text {
+        padding: 48px 24px;
+        text-align: center;
+      }
+      .hero-bullets li { justify-content: center; }
+
+      .category-grid { grid-template-columns: 1fr 1fr; }
+      .category-grid-wide { grid-template-columns: repeat(3, 1fr); }
+
+      .gift-builder-banner { grid-template-columns: 1fr; }
+      .gift-builder-banner img { height: 220px; }
+
+      .about-inner { grid-template-columns: 1fr; text-align: center; }
+      .about-logo { margin: 0 auto; }
+
+      .usp-inner { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .header-top { display: flex; align-items: center; justify-content: space-between; padding: 12px 32px; }
+    }
+
+    @media (max-width: 560px) {
+      .header-top .social-links { display: none; }
+      .category-grid { grid-template-columns: 1fr; }
+      .category-grid-wide { grid-template-columns: 1fr 1fr; }
+      .section { padding: 40px 20px; }
+    }
+
+    .cart-btn { background: none; border: none; cursor: pointer; color: var(--mid); position: relative; transition: color 0.2s; padding: 0; display: flex; align-items: center; }
+    .cart-btn:hover { color: var(--rose); }
+  
+    footer { background: var(--charcoal); color: rgba(255,255,255,.8); padding: 48px 32px 24px; margin-top: 64px; }
+    .footer-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+    .footer-brand img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; background: #f3e8e6; padding: 3px; }
+    .footer-brand p { font-size: 13px; line-height: 1.7; opacity: .7; margin-bottom: 16px; }
+    .footer-social { display: flex; gap: 12px; }
+    .footer-social a { color: rgba(255,255,255,.6); transition: color .2s; }
+    .footer-social a:hover { color: #fff; }
+    .footer-col h5 { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #fff; margin-bottom: 16px; }
+    .footer-col a { display: block; font-size: 13px; color: rgba(255,255,255,.65); margin-bottom: 8px; transition: color .2s; }
+    .footer-col a:hover { color: #fff; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; max-width: 1100px; margin: 0 auto; }
+    .footer-bottom p { font-size: 12px; opacity: .5; }
+    .payment-icons { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .payment-icons img { height: 20px; opacity: .6; filter: brightness(10); }
+    @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 480px) { .footer-grid { grid-template-columns: 1fr; } }
+  
+    /* iOS safe area fix */
+    .site-header {
+      padding-top: env(safe-area-inset-top);
+    }
+    @supports (padding-top: env(safe-area-inset-top)) {
+      .site-header { padding-top: max(0px, env(safe-area-inset-top)); }
+    }
+    /* Mobile nav improvements */
+    @media (max-width: 600px) {
+      .header-top { padding: 8px 16px; }
+      .logo-link img, .header-logo img { width: 96px; }
+      main, .shop-layout, section { padding-top: 8px; }
+    }
+
+  .makers-corner{max-width:1100px;margin:40px auto 0;padding:28px 24px;border-top:1px solid var(--blush-dark);scroll-margin-top:220px}.makers-corner h1{font-family:var(--serif);font-size:32px}.makers-corner p{margin:12px 0}.makers-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:24px 0}.makers-links h2{font-size:17px}.makers-links small{color:var(--mid)}.makers-corner a{color:#873a37;text-decoration:underline;text-underline-offset:3px}.makers-corner details{font-size:13px;color:var(--mid);max-width:900px}.makers-corner summary{cursor:pointer;padding:10px 0}.makers-corner a:focus-visible,.makers-corner summary:focus-visible{outline:3px solid #873a37;outline-offset:4px}@media(max-width:800px){.makers-links{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.makers-links{grid-template-columns:1fr}.makers-corner{padding:24px 20px}}
+</style>
+  
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-Cxk8PXNpeptW3BnTK8Zyt.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+<script src="/cmg-cart.js?v=11"></script>
+<!-- CMG-INDEX-v2 202606171905 -->
+</head>
+<body>
+  <div data-cmg-sale-banner class="promo-bar">
+    10% off your first order – use code <strong>WELCOME10</strong> &nbsp;•&nbsp; Free UK delivery on orders of £30 or more
+  </div>
+  <header class="site-header">
+    <div class="header-top">
+      <!-- Social links -->
+      <div class="social-links">
+        <a href="https://www.facebook.com/share/1C1mTyJjAo/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="mailto:contact@craftymousegifts.com" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+        </a>
+        <a href="https://www.instagram.com/crafty_mouse_gifts" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@CraftyMouseGifts1" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon fill="#fff" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@crafty.mouse" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.37 6.37 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.53V6.75a4.85 4.85 0 01-1.03-.06z"/></svg>
+        </a>
+      </div>
+
+      <!-- Logo -->
+      <a href="/" class="header-logo">
+        <img src="/logo.png?v=ac4315d" width="1005" height="944" alt="Crafty Mouse Gifts" onerror="this.style.display='none'">
+      </a>
+
+      <!-- Actions -->
+      <div class="header-actions">
+        <a href="/reviews.html">Reviews</a>
+        <a href="/account.html">Account</a>
+        <button class="cart-btn" id="cmg-cart-btn" onclick="openCart()" aria-label="Open basket">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span id="cmg-cart-badge" style="position:absolute;top:-6px;right:-8px;background:#e46d69;color:white;font-size:10px;width:16px;height:16px;border-radius:50%;display:none;align-items:center;justify-content:center;font-weight:700;"></span>
+      </button>
+        <div class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- DESKTOP NAV -->
+    <nav>
+      <div class="nav-inner">
+        <div class="nav-item"><a href="/">Home</a></div>
+        <div class="nav-item">
+          <a href="/shop.html">Shop</a>
+          <div class="dropdown">
+            <div class="has-sub">
+              <a href="/shop.html#candles">Candles</a>
+              <div class="sub-dropdown">
+                <a href="/shop.html#classic-candles">Classic Candles</a>
+                <a href="/shop.html#handmade-candles">Handmade Container & Handpoured</a>
+                <a href="/shop.html#reiki-candles">Reiki Crystal Candles</a>
+              </div>
+            </div>
+            <a href="/shop.html#gift-packages">Gift Packages</a>
+            <div class="has-sub">
+              <a href="/shop.html#individual-gifts">Individual Gifts</a>
+              <div class="sub-dropdown">
+                <a href="/shop.html#individual-gifts">Fridge Magnets</a>
+                <a href="/shop.html#individual-gifts">Hamsa Tealight Holder</a>
+                <a href="/shop.html#individual-gifts">OceanKind Keyring</a>
+              </div>
+            </div>
+            <div class="has-sub">
+              <a href="/shop.html#wax-melts">Wax Melt Home Living</a>
+              <div class="sub-dropdown">
+                <a href="/shop.html#wax-melt-bouquets">Wax Melt Bouquets</a>
+                <a href="/shop.html#wax-melt-burners">Wax Melt Burners</a>
+                <a href="/shop.html#wax-melt-selections">Wax Melt Selections ✨ Bestseller</a>
+                <a href="/shop.html#wax-melt-hearts">Wax Melts 5 Hearts in a Box</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a href="/gift-builder.html">Gift Builder</a></div>
+        <div class="nav-item">
+          <a href="/wellness.html">Wellness</a>
+          <div class="dropdown">
+            <a href="/calming-tool.html">Calming Tool</a>
+            <a href="/affirmations.html">Affirmations</a>
+            <a href="/scent-finder.html">Scent Finder</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="/scent-finder.html">Scent Finder</a></div>
+        <div class="nav-item"><a href="/about.html">About</a></div>
+        <div class="nav-item"><a href="/contact.html">Contact Us</a></div>
+      </div>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="/">Home</a>
+      <div class="mobile-nav-row">
+        <a href="/shop.html">Shop</a>
+        <button type="button" class="mobile-sub-toggle" onclick="toggleMobileSub(this)" aria-label="Toggle Shop categories">▾</button>
+      </div>
+      <div class="mobile-sub">
+        <a href="/shop.html#candles">— Candles</a>
+        <a href="/shop.html#classic-candles">— — Classic Candles</a>
+        <a href="/shop.html#handmade-candles">— — Handmade Container & Handpoured</a>
+        <a href="/shop.html#reiki-candles">— — Reiki Crystal Candles</a>
+        <a href="/shop.html#gift-packages">— Gift Packages</a>
+        <a href="/shop.html#individual-gifts">— Individual Gifts</a>
+        <a href="/shop.html#wax-melts">— Wax Melt Home Living</a>
+        <a href="/shop.html#wax-melt-bouquets">— — Wax Melt Bouquets</a>
+        <a href="/shop.html#wax-melt-burners">— — Wax Melt Burners</a>
+        <a href="/shop.html#wax-melt-selections">— — Wax Melt Selections ✨</a>
+        <a href="/shop.html#wax-melt-hearts">— — Wax Melts 5 Hearts in a Box</a>
+      </div>
+      <a href="/gift-builder.html">Gift Builder</a>
+      <a href="/wellness.html">Wellness</a>
+      <a href="/scent-finder.html">Scent Finder</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact Us</a>
+    </div>
+  </header>
+  <main>
+  <section id="makers-corner" class="makers-corner" aria-labelledby="makers-title"><h1 id="makers-title">Maker’s Corner</h1><p>If you enjoy making as well as browsing, these selected external beginner guides might interest you.</p><div class="makers-links"><div><h2>Candles</h2><p>Candle Making: The Complete Guide<br><small>By Candle Shack · Supplier learning hub</small></p><a href="https://candle-shack.com/pages/pages-candle-making-hub" target="_blank" rel="noopener noreferrer" aria-label="Visit external resource: Candle Making: The Complete Guide (opens in a new tab)">Visit external resource ↗</a></div><div><h2>Wax Melts</h2><p>How to Make Clamshell Wax Melts<br><small>By CandleScience · US supplier guide · video and text</small></p><a href="https://www.candlescience.com/learning/make-clamshell-wax-melts/" target="_blank" rel="noopener noreferrer" aria-label="Visit external resource: How to Make Clamshell Wax Melts (opens in a new tab)">Visit external resource ↗</a></div><div><h2>Reed Diffusers</h2><p>Diffuser-making tips<br><small>By Candle Shack · Supplier guide</small></p><a href="https://candle-shack.co.uk/pages/diffuser-tips" target="_blank" rel="noopener noreferrer" aria-label="Visit external resource: Diffuser-making tips (opens in a new tab)">Visit external resource ↗</a></div><div><h2>Room Sprays</h2><p>How to Make Room Sprays That Last<br><small>By NI Candle Supplies · Supplier guide</small></p><a href="https://www.nicandlesupplies.com/blogs/how-to-guides/how-to-make-rooms-sprays-that-last" target="_blank" rel="noopener noreferrer" aria-label="Visit external resource: How to Make Room Sprays That Last (opens in a new tab)">Visit external resource ↗</a></div></div><p>For more beginner and experienced-maker resources, explore Michaela’s separate website, CLPeasy: <a href="https://clpeasy.com/making-guides.html" target="_blank" rel="noopener noreferrer">Making guides ↗</a> · <a href="https://clpeasy.com/design-ideas.html" target="_blank" rel="noopener noreferrer">Design ideas &amp; inspiration ↗</a>.</p><details><summary>A little note about these external resources</summary><p>These are independent external resources, shared for inspiration and learning. The collection is not exhaustive. Inclusion does not mean we have verified every instruction or endorse the creator, provider or their products. Check publication dates, current supplier guidance and the safety requirements relevant to your materials, finished product and where you sell. Recipes may be specific to particular supplies or countries. US supplier guides are included for making techniques; their legal and labelling advice may differ from GB requirements. Links checked 22 October 2026. External resources open in a new tab.</p></details></section>
+  </main>
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/logo.png" alt="Crafty Mouse Gifts">
+        <p>Handmade soy candles, wax melts and Reiki-inspired crystal gifts — made with love in the Scottish Borders.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/share/1C1mTyJjAo/?mibextid=wwXIfr" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="https://www.instagram.com/crafty_mouse_gifts" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg></a>
+          <a href="https://www.tiktok.com/@crafty.mouse" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.37 6.37 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.53V6.75a4.85 4.85 0 01-1.03-.06z"/></svg></a>
+          <a href="https://www.youtube.com/@CraftyMouseGifts1" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon fill="#fff" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Shop</h5>
+        <a href="/shop.html#candles">Candles</a>
+        <a href="/shop.html#wax-melts">Wax Melt Home Living</a>
+        <a href="/shop.html#gift-packages">Gift Packages</a>
+        <a href="/shop.html#individual-gifts">Individual Gifts</a>
+        <a href="/gift-builder.html">Gift Builder</a>
+      </div>
+      <div class="footer-col"><h5>Wellness</h5>
+        <a href="/wellness.html">Wellness</a>
+        <a href="/scent-finder.html">Scent Finder</a>
+        <a href="/affirmations.html">Affirmations</a>
+        <a href="/calming-tool.html">Calming Tool</a>
+      </div>
+      <div class="footer-col"><h5>Info</h5>
+        <a href="/makers-corner.html">Maker’s Corner</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact Us</a>
+        <a href="/reviews.html">Reviews</a>
+        <a href="/returns.html">Returns &amp; Refunds</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms &amp; Conditions</a>
+      <a href="/cookie-policy.html">Cookie Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Copyright 2026 Crafty Mouse Gifts. All Rights Reserved.</p>
+      <div class="payment-icons">
+        <img src="https://assetsbeta.create-cdn.net/_assets/livesites/component/card-logos/mastercard.svg" alt="Mastercard">
+        <img src="https://assetsbeta.create-cdn.net/_assets/livesites/component/card-logos/visa.svg" alt="Visa">
+        <img src="https://assetsbeta.create-cdn.net/_assets/livesites/component/card-logos/paypal.svg" alt="PayPal">
+        <img src="https://assetsbeta.create-cdn.net/_assets/livesites/component/card-logos/applepay.svg" alt="Apple Pay">
+        <img src="https://assetsbeta.create-cdn.net/_assets/livesites/component/card-logos/googlepay.svg" alt="Google Pay">
+        <img src="https://assetsbeta.create-cdn.net/_assets/livesites/component/card-logos/clearpay.svg" alt="Clearpay">
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

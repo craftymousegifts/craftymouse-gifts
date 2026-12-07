@@ -3,7 +3,7 @@ title: Moon Face Fridge Magnets
 price: 4.99
 description: >-
   Add a touch of celestial charm to your kitchen or workspace with these
-  handcrafted eco resin moon face fridge magnets.
+  handcrafted resin moon face fridge magnets.
 
 
   Each magnet features a beautifully sculpted moon design with delicate facial details, creating a subtle, artistic accent for any magnetic surface.
@@ -15,7 +15,7 @@ description: >-
   Features
 
 
-  Handmade eco resin magnets
+  Handmade resin magnets
 
   Sculpted designs
 
@@ -32,7 +32,7 @@ description: >-
 
   Perfect as a housewarming gift, stocking filler or small handmade décor piece for any design enthusiasts.
 image: https://sites.create-cdn.net/siteimages/74/7/9/747971/21/8/1/21811012/1363x1024.png
-category: Eco-Resin Fridge Magnets
+category: Resin Fridge Magnets
 sku: "8378655"
 in_stock: true
 ---

@@ -8,7 +8,7 @@ description: >-
   magnetic surface.
 
 
-  These magnets are handcrafted using eco-friendly resin, creating a smooth, stone-like finish that is both lightweight and durable.
+  These magnets are handcrafted using resin, creating a smooth, stone-like finish that is both lightweight and durable.
 
 
   The minimalist circular design highlights the intricate symbols while fitting effortlessly into modern, rustic or spiritual home décor styles.
@@ -31,7 +31,7 @@ description: >-
   Product Details
 
 
-  Handmade eco resin fridge magnet
+  Handmade resin fridge magnet
 
   Available in four symbolic designs
 
@@ -48,7 +48,7 @@ description: >-
 
   A thoughtful gift for lovers of Celtic symbolism, pagan décor, or handmade home accessories.
 image: https://sites.create-cdn.net/siteimages/74/7/9/747971/21/8/1/21811018/1025x1024.png
-category: Eco-Resin Fridge Magnets
+category: Resin Fridge Magnets
 sku: "8378656"
 in_stock: true
 ---

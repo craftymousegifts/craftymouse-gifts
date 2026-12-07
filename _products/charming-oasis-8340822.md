@@ -5,10 +5,10 @@ description: >-
   Soft floral fragrance, mixed with a slightly cream and powdery aroma.
 
 
-  Prepare yourself to relax and unwind by lighting CMG's fragrance oil candle.
 
 
-  The Charming Oasis Candle is relaxation in a glass. Poured into a heatproof tin, this candle features a light cream green colour in creamy soy wax, topped with crystals, biodegradable glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
+
+  The Charming Oasis Candle is hand-poured. Poured into a heatproof tin, this candle features a light cream green colour in creamy soy wax, topped with crystals, glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
 
 
   The scent? Fresh, Floral, or slightly sweet and fruity profile.

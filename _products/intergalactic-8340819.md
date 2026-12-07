@@ -8,16 +8,16 @@ description: >-
   tones.
 
 
-  Prepare yourself to relax and unwind by lighting CMG's fragrance oil candle.
 
 
-  The Intergalactic Candle is relaxation in a glass. Poured into a heatproof tin, this candle features a blue colour in creamy soy wax, topped with crystals, biodegradable glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
+
+  The Intergalactic Candle is hand-poured. Poured into a heatproof tin, this candle features a blue colour in creamy soy wax, topped with crystals, glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
 
 
-  The scent? 
+  The scent?
 
 
-  The overall scent profile is fresh and uplifting, often described as having a "peppermint and zesty bergamot" aroma. 
+  The overall scent profile is fresh and uplifting, often described as having a "peppermint and zesty bergamot" aroma.
 image: https://sites.create-cdn.net/siteimages/74/7/9/747971/21/6/7/21676904/1825x1369.png
 category: Standard Candle Range
 sku: "8340819"

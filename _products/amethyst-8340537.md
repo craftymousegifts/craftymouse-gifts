@@ -2,14 +2,14 @@
 title: Amethyst - Candle
 price: 16
 description: >-
-  Features calming scents like, Blackcurant, Peony and Violet, topped with
+  Scented with blackcurrant, peony and violet, topped with
   actual Reiki-cleansed Amethyst crystals.
 
 
-  Prepare yourself to relax and unwind by lighting CMG's fragrance oil candle.
 
 
-  The Amethyst Candle is relaxation in a glass. Poured into a heatproof tin, this candle features a lilac colour in creamy soy wax, topped with crystals, biodegradable glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
+
+  The Amethyst Candle is hand-poured. Poured into a heatproof tin, this candle features a lilac colour in creamy soy wax, topped with crystals, glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
 
 
   The scent? It is just like Parma Violets, sweet and floral.

@@ -3,7 +3,7 @@ title: Handmade Arch Jesmonite Wax Melt Warmer
 price: 19.99
 description: >-
   Elevate your home fragrance ritual with this beautifully handcrafted Arch Wax
-  Melt Warmer, made from eco‑friendly Jesmonite. Each piece is individually
+  Melt Warmer, made from Jesmonite. Each piece is individually
   poured, sanded, and sealed by hand, giving it a smooth, stone‑like finish and
   a unique character that can only come from artisan craftsmanship.
 

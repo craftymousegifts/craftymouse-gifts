@@ -1,9 +1,8 @@
 ---
-title: The Eco Gifting Set
-tagline: Beautiful, sustainable and thoughtfully made in the Scottish Borders.
-description: "For the eco-conscious gift recipient. All made with plant-based and recycled materials. Gorgeous packaging included."
+title: The Handmade Gift Set
+tagline: A selection of handmade gifts from the Scottish Borders.
+description: "A selection of handmade gifts, presented in a gift box."
 price: 41.99
-badge: Eco-Friendly
 image: null
 products: []
 recipients:
@@ -12,6 +11,4 @@ recipients:
 occasions:
   - Thank You
   - New Home
-types:
-  - Eco-Friendly
 ---

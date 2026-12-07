@@ -3,16 +3,16 @@ title: Meditation - Candle
 price: 16
 description: >-
   Calming, earthy and woody blend with soft floral and sweet notes designed to
-  inspire relaxation and mental clarity. 
+  inspire relaxation and mental clarity.
 
 
-  Prepare yourself to relax and unwind by lighting CMG's fragrance oil candle.
 
 
-  The Meditation Candle is relaxation in a glass. Poured into a heatproof tin, this candle features a clean white colour in creamy soy wax, topped with crystals, biodegradable glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
+
+  The Meditation Candle is hand-poured. Poured into a heatproof tin, this candle features a clean white colour in creamy soy wax, topped with crystals, glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
 
 
-  The scent? 
+  The scent?
 
 
   Top Notes: Sweet orange, delicate green leaf, and chamomile.

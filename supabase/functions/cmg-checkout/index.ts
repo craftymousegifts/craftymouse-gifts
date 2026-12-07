@@ -8,7 +8,6 @@ import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 
 const ALLOWED_ORIGINS = ['https://craftymousegifts.com', 'https://www.craftymousegifts.com', 'https://craftymousegifts.netlify.app'];
 const SALE_START = Date.parse('2026-11-27T00:00:00Z');
-const CYBER_END = Date.parse('2026-12-01T00:00:00Z');
 const SALE_END = Date.parse('2026-12-25T00:00:00Z');
 const CMG_CLASSIC_CANDLE_PRICES = new Set([
   'price_1TizjiQpAVWZATGhr6BBDNsF',
@@ -49,7 +48,7 @@ const CATALOGUE = new Map<string, [string, number]>([
   ["price_1TizjrQpAVWZATGhAlnTIndW", ["Charming Oasis", 1600]],
   ["price_1TizjsQpAVWZATGhkaq4Mybg", ["Intergalactic", 1600]],
   ["price_1TizjsQpAVWZATGhCKC1yWSZ", ["Amethyst", 1600]],
-  ["price_1TizjaQpAVWZATGhHzLuPxhq", ["Eco-Friendly Jesmonite Candle", 2699]],
+  ["price_1TizjaQpAVWZATGhHzLuPxhq", ["Hand-Cast Jesmonite Candle", 2699]],
   ["price_1TizjtQpAVWZATGhQoKq1exn", ["Root Chakra", 2499]],
   ["price_1TizjOQpAVWZATGhbuWSBndO", ["Sacral Chakra", 2499]],
   ["price_1TizjuQpAVWZATGhMvNzAXne", ["Solar Plexus", 2499]],
@@ -59,13 +58,13 @@ const CATALOGUE = new Map<string, [string, number]>([
   ["price_1TizjxQpAVWZATGhyi67MCAB", ["Crown Chakra", 2499]],
   ["price_1TizjTQpAVWZATGh4CmdKhgQ", ["The Candle Lover's Collection", 3699]],
   ["price_1TizjTQpAVWZATGhWVSs7WsZ", ["The Dad's Treat Box", 1899]],
-  ["price_1TizjSQpAVWZATGhWPcBdmMJ", ["The Eco Gifting Set", 4199]],
+  ["price_1TizjSQpAVWZATGhWPcBdmMJ", ["The Handmade Gift Set", 4199]],
   ["price_1TizjRQpAVWZATGhoIRgWEG2", ["The Grand Occasion Gift Box", 5999]],
   ["price_1TizjQQpAVWZATGhDMWQs4XY", ["The Luxury Home Spa", 5999]],
   ["price_1TizjQQpAVWZATGhwRJQwjWc", ["The Relaxation Box", 4699]],
   ["price_1TizjPQpAVWZATGhhMTCTIQL", ["The Wax Melt Treat", 1899]],
   ["price_1TizjVQpAVWZATGhgykZxsNa", ["Seashell Keyring", 499]],
-  ["price_1TizjYQpAVWZATGhlRlqbD4x", ["Eco Resin Hamsa Tealight Holder", 1999]],
+  ["price_1TizjYQpAVWZATGhlRlqbD4x", ["Resin Hamsa Tealight Holder", 1999]],
   ["price_1TizjaQpAVWZATGhfGSdqY54", ["Celtic & Pagan Symbol Fridge Magnets", 399]],
   ["price_1TizjbQpAVWZATGhDSBnHfYU", ["Moon Face Fridge Magnets", 499]],
   ["price_1TizjhQpAVWZATGha7x7TT89", ["Rose Floral Bouquet", 2999]],
@@ -314,7 +313,7 @@ serve(async (req) => {
       : 'Standard UK Delivery (£3.95)';
     params['shipping_options[0][shipping_rate_data][fixed_amount][amount]'] = freeDelivery ? '0' : '395';
     if (sale) {
-      params['metadata[offer]'] = now < CYBER_END ? 'Black Friday and Cyber Monday' : 'Christmas Sale';
+      params['metadata[offer]'] = 'Christmas Sale';
       params['expires_at'] = String(Math.floor(Math.min(now + 3600000, Math.max(SALE_END, now + 31 * 60000)) / 1000));
     }
 

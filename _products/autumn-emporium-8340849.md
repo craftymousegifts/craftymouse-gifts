@@ -7,20 +7,20 @@ description: >-
   evokes the feeling of the autumn season.
 
 
-  Prepare yourself to relax and unwind by lighting CMG's fragrance oil candle.
 
 
-  The Autumn Emporium Candle is relaxation in a glass. Poured into a heatproof tin, this candle features a warm burnt orange colour in creamy soy wax, topped with crystals, biodegradable glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
+
+  The Autumn Emporium Candle is hand-poured. Poured into a heatproof tin, this candle features a warm burnt orange colour in creamy soy wax, topped with crystals, glitter and high quality craft glass stones for that ultra-realistic, vibrant look.
 
 
-  The scent? 
+  The scent?
 
 
   Top Notes: A fresh, tart opening of lemon and rhubarb.
 
   Mid Notes (Heart): A sweet, fruity middle with berries, plums, and a spicy hint of clove.
 
-  Base Notes: A warm and comforting finish of vanilla. 
+  Base Notes: A warm and comforting finish of vanilla.
 
   Reviewers describe the scent as pleasant, fresh, long-lasting and quite sweet, though not exclusively fruity.
 image: https://sites.create-cdn.net/siteimages/74/7/9/747971/21/6/7/21677047/1369x1825.png
